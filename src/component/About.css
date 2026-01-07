@@ -1,0 +1,22 @@
+/* About.css */
+.profile-pic {
+  border-radius: 50%;
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .profile-pic {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-pic {
+    max-width: 100px;
+  }
+}

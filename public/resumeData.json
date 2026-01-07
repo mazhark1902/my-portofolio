@@ -1,0 +1,194 @@
+{
+  "main": {
+    "name": "Muhammad Azhar Khoirulloh",
+    "description": "Software Engineering || Web Developer || UIUX Designer || ERP Enthusiast",
+    "image": "IMG_1491.JPG",
+    "github": "https://github.com/mazhark1902",
+    "project": "https://github.com/mazhark1902",
+    "bio": "An Graduated Information Systems who is eager to expand her horizons. With a strong interest in Web Development and strategic aspects of software development, currently looking for opportunities to develop her skills in Software Development or Enterprise Resource Planning and other related fields.",
+    "contactmessage": "Thank you for visiting My Portfolio. If you are interested in working together or have further questions, please fill out the contact form below. I will be happy to reply as soon as possible",
+    "email": "Mazhar1902@gmail.com",
+    "phone": "0812-9576-1112",
+    "address": {
+      "street": "Jl Kasuari VII",
+      "city": "Bekasi",
+      "state": "West Java",
+      "zip": "17530"
+    },
+    "website": "https://github.com/mazhark1902",
+    "resumedownload": "https://github.com/mazhark1902",
+    "social": [
+      {
+        "name": "facebook",
+        "url": "https://github.com/mazhark1902",
+        "className": "fa fa-facebook"
+      },
+      {
+        "name": "twitter",
+        "url": "http://twitter.com",
+        "className": "fa fa-twitter"
+      },
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/muhammad-azhar-a51625244",
+        "className": "fa fa-linkedin"
+      },
+      {
+        "name": "instagram",
+        "url": "https://www.instagram.com/azhar.khrllh/",
+        "className": "fa fa-instagram"
+      },
+      {
+        "name": "github",
+        "url": "https://github.com/mazhark1902",
+        "className": "fa fa-github"
+      }
+    ]
+  },
+  "resume": {
+    "skillmessage": "Versatile software engineer skilled in multiple programming languages and frameworks, with a proven track record of delivering production-ready projects. I design and build robust web applications and backend systems, craft intuitive and high-impact UI/UX, and drive measurable improvements in operational efficiency through SAP/ERP implementations (SAP PP). With hands-on experience across ASP.NET, Laravel, Java, React, PHP, Flutter, and SQL/NoSQL databases, I translate business requirements into practical, scalable solutions and lead deployments that solve real problems. Passionate about user-centered design, performance, and continuous improvement — ready to bring technical excellence and design leadership to your team.",
+    "education": [
+      {
+        "school": "President University",
+        "degree": "Bachelor degree of Computer Science",
+        "graduated": "Graduated on December 2025",
+        "description": "Relevant Course : Web Design, Web Application Development, Database System, Information System Analysis and Design, Information System Testing and Implementation, Enterprise Resource Planning | GPA : 3,73/4.00",
+        "logo": "images/Logokuliah.jpg"
+      },
+      {
+        "school": "SMAIT As-Syifa Boarding School",
+        "degree": "Science",
+        "graduated": "May 2019",
+        "description": "GPA : 89.95",
+        "logo": "images/Logosma.jpg"
+      }
+    ],
+    "workExperience": [
+      {
+        "company": "PT Mattel Indonesia",
+        "title": "Full-Stack .NET Developer Intern",
+        "years": "June 2025 - December 2025",
+        "description": [
+          "▪ Translated business requirements into technical specs by developing BRDs and mapping complex workflows through Flowcharts/DFDs.",
+          "▪ Led the migration and consolidation of multiple legacy web systems into a unified .NET MVC platform, optimizing database performance using SQL Server.",
+          "▪ Developed seamless data integration between the web platform, RESTful APIs, and enterprise systems (IBM AS400).",
+          "▪ Streamlined procurement operations by digitizing manual Excel VBA processes into a centralized web application, improving data nteg ity and real-time tracking."
+        ],
+        "logo": "images/logomattel.png"
+      },
+      {
+        "company": "PT Supernova Flexible Packaging",
+        "title": "IT SAP PP Functional Intern",
+        "years": "Sept 2024 - March 2025",
+        "description": [
+          "▪ Developed comprehensive User Manuals and conducted User Training for production staff to ensure smooth adoption of SAP processes. ",
+          "▪ Supporting Managed and maintained SAP PP Master Data, including Bill of Materials (CS01) and Work Centers (CR01) to ensure production accuracy.",
+          "▪ Participating in User Acceptance Testing (UAT), helping users validate system functionality and ensuring it met business requirements. ",
+          "▪ Collaborated with cross-functional teams to identify and resolve issues during SAP PP implementation, ensuring a successful go-live."
+        ],
+        "logo": "images/logosupernova2.png"
+      }
+    ],
+    "work": [
+      {
+        "company": "PUMA IS INFORMATION SYSTEM (HIMA)",
+        "title": "Member Of Division Design",
+        "years": "December 2023 - June 2024",
+        "description": "Develop and execute design concepts for the Instagram feed each month, including selecting color palettes, fonts, and themes | Collaborating across divisions with the Communications Division to convey messages visually in each Instagram post",
+        "logo": "images/Logosma.jpg"
+      }
+    ],
+    "skills": [
+      {
+        "name": "ASP.NET",
+        "level": "80%"
+      },
+      {
+        "name": "Laravel",
+        "level": "90%"
+      },
+      {
+        "name": "Java",
+        "level": "70%"
+      },
+      {
+        "name": "ReactJS",
+        "level": "50%"
+      },
+      {
+        "name": "PHP",
+        "level": "90%"
+      },
+      {
+        "name": "JavaScript",
+        "level": "80%"
+      },
+      {
+        "name": "Flutter",
+        "level": "80%"
+      },
+      {
+        "name": "SQL/NOSQL (MySQL, SQL Server, MongoDB)",
+        "level": "90%"
+      },
+      {
+        "name": "Figma",
+        "level": "90%"
+      },
+      {
+        "name": "Adobe Photoshop",
+        "level": "80%"
+      },
+      {
+        "name": "SAP PP Module",
+        "level": "50%"
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": [
+      {
+        "title": "AIS: A Web Based Product Management System and Personalized Product Recommendation",
+        "category": "Final Project Capstone University (Laravel, MySQL)",
+        "image": "AIS.PNG",
+        "url": "https://github.com/mazhark1902/Product-Recommendation-System-Web-based"
+      },
+      {
+        "title": "Shipping Management System",
+        "category": "Final Project For Subject Manufacturing Resource Planning",
+        "image": "01 porto.PNG",
+        "url": "https://github.com/mazhark1902/shipping-management-system-2"
+      },
+      {
+        "title": "Laundry Management System",
+        "category": "Web app for managing orders, scheduling laundry businesses",
+        "image": "laundry.PNG",
+        "url": "https://github.com/mazhark1902/Laundry-Management-System"
+      },
+      {
+        "title": "Presmun Website",
+        "category": "Event Website for President University Model United Nation",
+        "image": "02 porto.PNG",
+        "url": "http://www.presmun.com"
+      },
+      {
+        "title": "UI/UX Tany Mobile App",
+        "category": "UI/UX Design for Tany Indonesia Mobile Application",
+        "image": "03 porto.PNG",
+        "url": "https://www.figma.com/proto/nYIke2RB2zp0w1UPVNnWBy/Tany-Indonesia?page-id=496%3A4910&node-id=724-19632&viewport=1557%2C141%2C0.25&t=CpLpoGMbD1vQYRLr-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=724%3A19632"
+      },
+      {
+        "title": "UI/UX Library Mobile App",
+        "category": "UI/UX Design for President University Library Mobile Application",
+        "image": "04 porto.PNG",
+        "url": "https://www.figma.com/proto/EtY6q0klvlEx7vB4enPxXh/IS-Design-UIUX-Mobile-App-Library-President-University?page-id=0%3A1&node-id=30-1743&viewport=-1086%2C399%2C0.57&t=KmVp2KsWR3FHOXea-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=20%3A949"
+      },
+      {
+        "title": "Software Testing Case for Facebook Application",
+        "category": "Create Some Testing Case in Facebook Appplication",
+        "image": "06 porto.PNG",
+        "url": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+/* Header.css */
+#home {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  margin: auto;
+}
+
+#nav-wrap {
+  background: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  right: 100;
+}
+.mobile-btn {
+  display: block;
+  position: absolute;
+  right: 200px;
+  top: 10px;
+  z-index: 1100;
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+}
+
+.nav li {
+  margin: 0 15px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  /* avoid overflowing viewport on small screens */
+  box-sizing: border-box;
+  padding: 20px 1rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  width: min(100%, 640px);
+  max-width: 92%;
+}
+
+.banner-text h1 {
+  margin: 0;
+  font-size: 1rem;
+  color: white;
+}
+
+.banner-text h3 {
+  margin: 7px 0 0;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.social {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+  display: flex;
+  justify-content: center;
+}
+
+.social a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.social .button {
+  padding: 10px 20px;
+  border: 1px solid white;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.social .button:hover {
+  background: white;
+  color: black;
+}
+
+.scrolldown {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.icon-down-circle {
+  font-size: 3rem;
+  color: white;
+  border-radius: 10px;
+  animation: bounce 0.9s infinite;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .banner-text h1 {
+    font-size: 2.5rem;
+  }
+
+  .banner-text h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-text h1 {
+    font-size: 2rem;
+  }
+
+  .banner-text h3 {
+    font-size: 1rem;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav li {
+    margin: 10px 0;
+  }
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) translateY(-5px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-20px);
+  }
+}
